@@ -15,3 +15,5 @@ secrets.go
 
 /deploy/subgraph
 /deploy/exchange
+config.bat
+node_modules
